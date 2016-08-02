@@ -4,3 +4,4 @@ How to connect program to your database:
 2. Open Visual Studio project 
 3. Delete "TourManagerBaseModel"
 4. Add "TourManagerBaseModel" again, but connected to your local (or not) server.
+5. Build project. ;)
